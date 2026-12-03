@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# CoreTrace
+*.db
+*.sqlite
+*.sqlite3
+reports/
+.idea/
+.vscode/
